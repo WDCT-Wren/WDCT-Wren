@@ -55,26 +55,6 @@ struct Wren
   </tr>
   <tr>
     <td align="center" width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/WDCT-Wren/SeraphIV">SeraphIV</a></h3>
-      Arduino IV fluid monitor. A load cell tracks remaining volume and sends SMS alerts to the nurse at 30%, 15%, and 5%.<br/>
-          <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)" height="20"/>
-          <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)" height="20"/>
-      <br/><br/>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/CodeKheb/HelloWorld-CodeShare">CodeShare</a></h3>
-        Real-time team chat that surfaces GitHub pushes, PRs, and commit diffs in the conversation. Built in 5 days.<br/>
-            <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="20" />
-            <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" height="20" />
-            <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" height="20" />
-            <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white" height="20" />
-            <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="20" />
-            <img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=46E3B7" height="20" />
-      <br/><br/>
-    </td>
-  </tr>
-    <tr>
-    <td align="center" width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/CodeKheb/DALOY">Project Daloy</a></h3>
        Android flood monitoring and road passability advisory system modeled for flood-prone roads. Flood status is tracked by an ultrasonic distance sensor uploaded to the cloud.<br/>
         <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="20" />
@@ -85,6 +65,26 @@ struct Wren
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" height="20" />
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" height="20" />  
         <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" height="20" /> 
+      <br/><br/>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/WDCT-Wren/SeraphIV">SeraphIV</a></h3>
+      Arduino IV fluid monitor. A load cell tracks remaining volume and sends SMS alerts to the nurse at 30%, 15%, and 5%.<br/>
+          <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)" height="20"/>
+          <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)" height="20"/>
+      <br/><br/>
+    </td>
+  </tr>
+    <tr>
+    <td align="center" width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/CodeKheb/HelloWorld-CodeShare">CodeShare</a></h3>
+        Real-time team chat that surfaces GitHub pushes, PRs, and commit diffs in the conversation. Built in 5 days.<br/>
+            <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="20" />
+            <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" height="20" />
+            <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" height="20" />
+            <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white" height="20" />
+            <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="20" />
+            <img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=46E3B7" height="20" />
       <br/><br/>
     </td>
     <td align="center" width="50%" valign="top">
